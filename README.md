@@ -46,7 +46,7 @@ cyber_nids/
 ## Installation
 Clone the repository:
 ```bash
-git clone <repository_url>
+git clone https://github.com/prajapati-kuldeep/cyber-nids.git
 cd cyber_nids
 ```
 
